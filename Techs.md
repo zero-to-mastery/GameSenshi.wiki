@@ -1,6 +1,4 @@
-## Techs
-
-Here is list of techs we use to build the project.
+Here is a list of techs we use to build the project.
 
 Frontend:
 
@@ -40,7 +38,7 @@ Backend:
 
 We prioritize developing experience, so we choose techs that are easy to use and rich in resources, if you have better suggestion you are free to voice it out.
 
-### Rendering
+## Rendering
 
 It is extremely unlikely we shift to Vue or Angular, we will implement React till the end.
 
@@ -48,19 +46,19 @@ You are free to use Class and Hook, but all cross component state must use Unsta
 
 May use isomorphic rendering like Nextjs in future but seem like bar is too high for most people to contribute.
 
-### Bootstrap
+## Bootstrap
 
 BLK currently is the best in the market now(as for 2019), this is not something that we should change easily however please let the team know if you found better, we can use it in other projects.
 
-### WorkBox
+## WorkBox
 
 Seem like there is no alternative to WorkBox, so we gonna stick with this one.
 
-### CSS
+## CSS
 
 We shall stick with CSS in JS tech, most likely JSS and Styled Component. We encourage you to write all your CSS in JS. As for components library, you are free to use any resources you want, as long as it doesn't bloated the app and it look nice.
 
-### Backend
+## Backend
 
 We decided to use firebase as it greatly reduces the workload, it is also a ground up solution with nice SDK plus it come with free plan (with is very rare for backend service).
 
