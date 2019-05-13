@@ -7,11 +7,10 @@ Frontend:
 | [React](https://reactjs.org/)                                         |     Rendering     | ⭐️⭐️⭐️⭐️⭐️ | 🌟🌟🌟🌟🌟 |
 | [Unstated-Next](https://github.com/jamiebuilds/unstated-next)         | State Management  |  ⭐️⭐️⭐️⭐️  |   🌟🌟🌟   |
 | [BLK](https://github.com/creativetimofficial/blk-design-system-react) |     Bootstrap     |  ⭐️⭐️⭐️⭐️  |    🌟🌟    |
-| [JSS](https://cssinjs.org/)                                           |     CSS in JS     |   ⭐️⭐️⭐️   |   🌟🌟🌟   |
+| [CSS in JS](https://github.com/MicheleBertoli/css-in-js)                                           |     CSS     |   ⭐️⭐️⭐️   |   🌟🌟🌟   |
 | [WorkBox](https://developers.google.com/web/tools/workbox/)           |  Service Worker   |   ⭐️⭐️⭐️   |  🌟🌟🌟🌟  |
 | [LocalForage](https://github.com/localForage/localForage)             | IndexedDB Wrapper |    ⭐️⭐️    |     🌟     |
 | [ky](https://github.com/sindresorhus/ky)                              |   Fetch Wrapper   |    ⭐️⭐️    |    🌟🌟    |
-| [Material-UI](https://material-ui.com/)                               |    Components     |     ⭐️     |    🌟🌟    |
 
 Backend:
 
@@ -56,7 +55,7 @@ Seem like there is no alternative to WorkBox, so we gonna stick with this one.
 
 ## CSS
 
-We shall fully utilize CSS in JS tech, most likely JSS and Styled Component. We encourage you to write all your CSS in JS. As for components library, you are free to use any resources you want, as long as it doesn't bloat the app and look nice.
+We shall fully utilize CSS in JS techs, most likely Styled Component, JSS or emotion. We encourage you to write all your CSS in JS. As for components library, you are free to use any resources you want, as long as it doesn't bloat the app and look nice.
 
 ## Backend
 
