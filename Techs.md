@@ -39,7 +39,7 @@ We prioritize developing experience, so we choose techs that are easy to use and
 
 ## Rendering
 
-It is extremely unlikely we shift to Vue or Angular, we will implement React till the end.
+It is extremely unlikely we shift to Vue or Angular, we will utilize React till the end.
 
 You are free to use Class and Hook, but all cross component state must use Unstated-Next.
 
@@ -55,7 +55,7 @@ Seem like there is no alternative to WorkBox, so we gonna stick with this one.
 
 ## CSS
 
-We shall fully utilize CSS in JS techs, most likely Styled Component, JSS or emotion. We encourage you to write all your CSS in JS. As for components library, you are free to use any resources you want, as long as it doesn't bloat the app and look nice.
+We shall fully utilize CSS in JS techs, most likely [Styled Component](https://github.com/styled-components/styled-components), [JSS](https://github.com/cssinjs/jss) or [Emotion](https://github.com/emotion-js/emotion). We encourage you to write all your CSS in JS. As for components library, you are free to use any resources you want, as long as it doesn't bloat the app and look nice.
 
 ## Backend
 
