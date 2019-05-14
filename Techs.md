@@ -6,7 +6,7 @@ Frontend:
 | :-------------------------------------------------------------------- | :---------------: | :--------: | :--------: |
 | [React](https://reactjs.org/)                                         |     Rendering     | ⭐️⭐️⭐️⭐️⭐️ | 🌟🌟🌟🌟🌟 |
 | [Unstated-Next](https://github.com/jamiebuilds/unstated-next)         | State Management  |  ⭐️⭐️⭐️⭐️  |   🌟🌟🌟   |
-| [BLK](https://github.com/creativetimofficial/blk-design-system-react) |     Bootstrap     |  ⭐️⭐️⭐️⭐️  |    🌟🌟    |
+| [BLK(reactstrap)](https://github.com/creativetimofficial/blk-design-system-react) |     Bootstrap     |  ⭐️⭐️⭐️⭐️  |    🌟🌟    |
 | [CSS in JS](https://github.com/MicheleBertoli/css-in-js)                                           |     CSS     |   ⭐️⭐️⭐️   |   🌟🌟🌟   |
 | [WorkBox](https://developers.google.com/web/tools/workbox/)           |  Service Worker   |   ⭐️⭐️⭐️   |  🌟🌟🌟🌟  |
 | [LocalForage](https://github.com/localForage/localForage)             | IndexedDB Wrapper |    ⭐️⭐️    |     🌟     |
@@ -48,6 +48,8 @@ May use isomorphic rendering like Nextjs in future but seem like the bar is too 
 ## Bootstrap
 
 BLK currently is the best in the market now(as for 2019), this is not something that we should change easily, however, please let the team know if you found better, we can use it in other projects.
+
+BLK use [reactstrap](https://reactstrap.github.io/) extensively.
 
 ## WorkBox
 
