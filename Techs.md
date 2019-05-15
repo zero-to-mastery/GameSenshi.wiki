@@ -9,8 +9,10 @@ Frontend:
 | [BLK(reactstrap)](https://github.com/creativetimofficial/blk-design-system-react) |     Bootstrap     |  ⭐️⭐️⭐️⭐️  |    🌟🌟    |
 | [CSS in JS](https://github.com/MicheleBertoli/css-in-js)                                           |     CSS     |   ⭐️⭐️⭐️   |   🌟🌟🌟   |
 | [WorkBox](https://developers.google.com/web/tools/workbox/)           |  Service Worker   |   ⭐️⭐️⭐️   |  🌟🌟🌟🌟  |
-| [LocalForage](https://github.com/localForage/localForage)             | IndexedDB Wrapper |    ⭐️⭐️    |     🌟     |
 | [ky](https://github.com/sindresorhus/ky)                              |   Fetch Wrapper   |    ⭐️⭐️    |    🌟🌟    |
+|[Formik](https://jaredpalmer.com/formik/)|Form Management|⭐️|🌟🌟
+| [LocalForage](https://github.com/localForage/localForage)             | IndexedDB Wrapper |    ⭐️    |     🌟     |
+
 
 Backend:
 
@@ -20,8 +22,8 @@ Backend:
 | [Web Push](https://github.com/web-push-libs/web-push) | Push Notification |   ⭐️⭐️⭐️   |   🌟🌟🌟   |
 | [CORS](https://github.com/expressjs/cors)             |       CORS        |    ⭐️⭐️    |     🌟     |
 | [Got](https://github.com/sindresorhus/got)            |     HTTP call     |    ⭐️⭐️    |    🌟🌟    |
-| [Busboy](https://github.com/mscdex/busboy)            |    Form Parser    |    ⭐️⭐️    |    🌟🌟    |
-| [UUID-v4](https://github.com/kelektiv/node-uuid)      |       UUID        |    ⭐️⭐️    |     🌟     |
+| [Busboy](https://github.com/mscdex/busboy)            |    Form Parser    |    ⭐️    |    🌟🌟    |
+| [UUID-v4](https://github.com/kelektiv/node-uuid)      |       UUID        |    ⭐️    |     🌟     |
 
 ⭐️⭐️⭐️⭐️⭐️: You need this to literally do anything.  
 ⭐️⭐️⭐️⭐️: Possible to contribute but extremely limited.  
