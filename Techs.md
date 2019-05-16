@@ -8,8 +8,8 @@ Frontend:
 | [Unstated-Next](https://github.com/jamiebuilds/unstated-next)         | State Management  |  ⭐️⭐️⭐️⭐️  |   🌟🌟🌟   |
 | [BLK(reactstrap)](https://github.com/creativetimofficial/blk-design-system-react) |     Bootstrap     |  ⭐️⭐️⭐️⭐️  |    🌟🌟    |
 | [CSS in JS](https://github.com/MicheleBertoli/css-in-js)                                           |     CSS     |   ⭐️⭐️⭐️   |   🌟🌟🌟   |
-| [WorkBox](https://developers.google.com/web/tools/workbox/)           |  Service Worker   |   ⭐️⭐️⭐️   |  🌟🌟🌟🌟  |
-|[React Final Form](https://github.com/final-form/react-final-form)|Form State Management|⭐️⭐️⭐️|🌟🌟🌟|
+| [WorkBox](https://developers.google.com/web/tools/workbox/)           |  Service Worker   |   ⭐️⭐️⭐️   |  🌟🌟🌟  |
+|[React Final Form](https://github.com/final-form/react-final-form)|Form State Management|⭐️⭐️⭐️|🌟🌟🌟🌟🌟|
 |[Yup](https://github.com/jquense/yup)|input validator|⭐️⭐️⭐️|🌟🌟|
 | [ky](https://github.com/sindresorhus/ky)                              |   Fetch Wrapper   |    ⭐️⭐️    |    🌟🌟    |
 | [LocalForage](https://github.com/localForage/localForage)             | IndexedDB Wrapper |    ⭐️    |     🌟     |
@@ -67,6 +67,8 @@ We shall fully utilize CSS in JS techs, most likely [Styled Component](https://g
 since this is an e-commerce platform, we probably going to deals with quite a number of form, in this case, we shall use react final form, this is so much better than dealing with the form state our self.
 
 Why final form over Formik? This is because final form is more flexible, it handles validation individually and much smaller in size.
+
+And yes, managing form is still difficult even with libraries.
 
 ## Yup
 Yup is a validator, use it with react final form.
