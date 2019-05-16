@@ -66,7 +66,7 @@ We shall fully utilize CSS in JS techs, most likely [Styled Component](https://g
 
 since this is an e-commerce platform, we probably going to deals with quite a number of form, in this case, we shall use react final form, this is so much better than dealing with the form state our self.
 
-Why final form over Formik? This is because final form is more flexible, it handles validation individually.
+Why final form over Formik? This is because final form is more flexible, it handles validation individually and much smaller in size.
 
 ## Yup
 Yup is a validator, use it with react final form.
