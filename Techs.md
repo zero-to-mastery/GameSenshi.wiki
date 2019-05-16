@@ -9,8 +9,8 @@ Frontend:
 | [BLK(reactstrap)](https://github.com/creativetimofficial/blk-design-system-react) |     Bootstrap     |  ⭐️⭐️⭐️⭐️  |    🌟🌟    |
 | [CSS in JS](https://github.com/MicheleBertoli/css-in-js)                                           |     CSS     |   ⭐️⭐️⭐️   |   🌟🌟🌟   |
 | [WorkBox](https://developers.google.com/web/tools/workbox/)           |  Service Worker   |   ⭐️⭐️⭐️   |  🌟🌟🌟🌟  |
+|[Formik](https://jaredpalmer.com/formik/)|Form Management|⭐️⭐️⭐️|🌟🌟
 | [ky](https://github.com/sindresorhus/ky)                              |   Fetch Wrapper   |    ⭐️⭐️    |    🌟🌟    |
-|[Formik](https://jaredpalmer.com/formik/)|Form Management|⭐️|🌟🌟
 | [LocalForage](https://github.com/localForage/localForage)             | IndexedDB Wrapper |    ⭐️    |     🌟     |
 
 
@@ -60,6 +60,10 @@ Seem like there is no alternative to WorkBox, so we gonna stick with this one.
 ## CSS
 
 We shall fully utilize CSS in JS techs, most likely [Styled Component](https://github.com/styled-components/styled-components), [JSS](https://github.com/cssinjs/jss) or [Emotion](https://github.com/emotion-js/emotion). We encourage you to write all your CSS in JS. As for components library, you are free to use any resources you want, as long as it doesn't bloat the app and look nice.
+
+## Formik
+
+since this is an e-commerce platform, we probably going to deals with quite a number of form, in this case we shall use Formik. Although it has some shortcoming like it handle the oncChange event indifferently but overall it is much better than we do handle the form state ourself.
 
 ## Backend
 
