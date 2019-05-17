@@ -23,6 +23,8 @@ If the user leaves the field, this put the field in `blur` state de-highlight th
 
 8. If the field was `active` and the user left the field, always highlight the field with `blur`(the default). Meanwhile `success` and `failed` highlight should persist. 
 
-9. In this state, the field is `dirty`(the form has value and the value is not the same with initial value). Whether the validation result is a `success` or `fails`, as long as the user continues typing or revisit and start typing in the same field again, highlight the field as `active` but keep the error texts if any. The reason to keep the error even though the no longer `failed` and is now `active`, is to remind the user that the reason he changes the field and guides him while he is inserting new input and also recall point 6, we shouldn't judge before the user finishes typing.
+9. In this state, the field is `dirty`(the form has value and the value is not the same with initial value). Whether the validation result is a `success` or `fails`, as long as the user continues typing or revisit and start typing in the same field again, highlight the field as `active` but keep the error texts if any.
 
-10. What action should we take if the user cleared the field (empty value)? In this case, the field is `clean` and you should remove `success` or `failed` highlight (the reasoning is similar to point 1). However if the user clicks submit, we should fail (the reasoning is similar to point 4).
+10. The reason to keep the error even though it no longer `failed` and is now `active`, is to remind the user the reason he changing the field and guides him while he is inserting new input and also recall point 6, we shouldn't judge before the user finishes typing.
+
+11. What action should we take if the user cleared the field (empty value)? In this case, the field is `clean` and you should remove `success` or `failed` highlight (the reasoning is similar to point 1). However if the user clicks submit, we should fail (the reasoning is similar to point 4).
