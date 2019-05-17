@@ -5,11 +5,11 @@ Frontend:
 | Tech                                                                  |       Usage       |  Priority  | Difficulty |
 | :-------------------------------------------------------------------- | :---------------: | :--------: | :--------: |
 | [React](https://reactjs.org/)                                         |     Rendering     | ⭐️⭐️⭐️⭐️⭐️ | 🌟🌟🌟🌟🌟 |
-| [Unstated-Next](https://github.com/jamiebuilds/unstated-next)         | State Management  |  ⭐️⭐️⭐️⭐️  |   🌟🌟🌟   |
+| [Unstated](https://github.com/jamiebuilds/unstated)         | State Management  |  ⭐️⭐️⭐️⭐️  |   🌟🌟   |
 | [BLK(reactstrap)](https://github.com/creativetimofficial/blk-design-system-react) |     Bootstrap     |  ⭐️⭐️⭐️⭐️  |    🌟🌟    |
+|[React Final Form](https://github.com/final-form/react-final-form)|Form State Management|⭐️⭐️⭐️|🌟🌟🌟🌟🌟|
 | [CSS in JS](https://github.com/MicheleBertoli/css-in-js)                                           |     CSS     |   ⭐️⭐️⭐️   |   🌟🌟🌟   |
 | [WorkBox](https://developers.google.com/web/tools/workbox/)           |  Service Worker   |   ⭐️⭐️⭐️   |  🌟🌟🌟  |
-|[React Final Form](https://github.com/final-form/react-final-form)|Form State Management|⭐️⭐️⭐️|🌟🌟🌟🌟🌟|
 |[Yup](https://github.com/jquense/yup)|input validator|⭐️⭐️⭐️|🌟🌟|
 | [ky](https://github.com/sindresorhus/ky)                              |   Fetch Wrapper   |    ⭐️⭐️    |    🌟🌟    |
 | [LocalForage](https://github.com/localForage/localForage)             | IndexedDB Wrapper |    ⭐️    |     🌟     |
@@ -43,10 +43,14 @@ We prioritize developing experience, so we choose techs that are easy to use and
 ## Rendering
 
 It is extremely unlikely we shift to Vue or Angular, we will utilize React till the end.
-
 You are free to use Class and Hook, but all cross component state must use Unstated-Next.
-
 May use isomorphic rendering like Nextjs in future but seem like the bar is too high for most people to contribute.
+
+## Unstated
+
+The hype over redux is totally unreasonable, Unstated can be picked up in 5 minutes and basically can do most things you need in redux.
+
+Not using Unstated-Next because hook cant be used in class component.
 
 ## Bootstrap
 
