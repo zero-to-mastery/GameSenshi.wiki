@@ -16,8 +16,8 @@ Below is my thinking process of how a perfect form should behave, imagine a sign
 
 5. If the user clicks the submit button without visiting or partially visiting the fields, we should change the state of `untouched` to `touched` and display "the field cannot be empty" message. We also don't need to validate touched fields because those already validate straight after user finish typing in such fields.
 
-6. When the user typing in the field, the field state is `active` and should highlight it with active color (normally blue). We do not validate until the user stop typing for a certain amount of time (eg 500ms) leave the field.
-If the user leaves the field, this put the field in `blur` state de-highlight the field and immediately run the validation (do not wait for the 500ms)
+6. When the user typing in the field, the field state is `active` and should highlight it with active color (normally blue). We do not validate until the user stop typing for a certain amount of time (eg 500ms) or leave the field.
+If the user leaves the field immediately after stop typing, put the field in `blur` state, de-highlight the field and immediately run the validation (do not wait for the 500ms)
 
 7. The reason we do not validate on the user every keystroke is first: we shouldn't judge his input if he hasn't finished typing; second: if the validation is async validation, you are sending too much request.
 
