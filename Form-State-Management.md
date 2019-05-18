@@ -14,7 +14,7 @@ Below is my thinking process of how a perfect form should behave, imagine a sign
 
 4. Validation involves two processes, sync (input format validation) and async (server validation), the async validation, should run only if sync validation is passed. the reason behind this is input format validation normally finish in an extremely short time and if it fails, it saves you from spending resource on the server side to validate it. You can, however, make both validation async and chain it for more fluid UI flow (although the benefit is extremely insignificant, your code does look a little bit nicer). Never run server validation in sync, the reason is obvious, it blocks your UI.
 
-5. If the user clicks the submit button without visiting or partially visiting the fields, we should change the state of `touched` to true and display "the field cannot be empty" message. We also don't need to validate touched fields because those already validate straight after user finish typing in such fields.
+5. If the user clicks the submit button without visiting or partially visiting the fields, we should change the state of `touched` to true and display "the field cannot be empty" message. We also don't need to validate `touched` fields because those already validate straight after user finish typing in such fields.
 
 6. When the user focuses on the field first time and did not type anything, we shouldn't start any new validation. 
 
@@ -32,3 +32,5 @@ If the user leaves the field immediately after stop typing, put the field in `bl
 12. The reason to keep the error even though it no longer `failed` and is now `active`, is to remind the user the reason he changing the field and guides him while he is inserting new input and also recall point 6, we shouldn't judge before the user finishes typing.
 
 13. What action should we take if the user cleared the field (`dirty` is false)? There are two possibilities, first is we should de-highlighted `failed` or `success` since the value is now equal to the initial value and the field look like what it is initially; second is we do not de-highlight, the highlight remains as it is. I prefer the latter one because if we de-highlight, it may give the user a false impression that the field is not `required` and reduce user attention on this field.
+
+14. After the user clicks submit, scroll up to the first `failed` field (or first validating field, whichever first) and focus on it with extra highlight. 
