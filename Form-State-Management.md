@@ -4,7 +4,7 @@ If we create a form that simply accepts values and submit it, it is easily doabl
 
 However, things quickly become really difficult when we want the natural feel of UI flow together with validation, both introduce a lot of states.
 
-Below is my thinking process of how a perfect form should behave, imagine a sign-up form with two fields: email and password.
+Below is my thinking process of how a perfect form should behave:
 
 1. Before the user visits the input of the form, we should highlight the input box with error or success colors and icons, even though empty input is not a correct input. In this case, every field in the form is in a state known as `untouched`. 
 
