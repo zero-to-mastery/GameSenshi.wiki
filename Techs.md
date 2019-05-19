@@ -50,7 +50,7 @@ May use isomorphic rendering like Nextjs in future but seem like the bar is too 
 
 The hype over redux is totally unreasonable, Unstated can be picked up in 5 minutes and basically can do most things you need in redux.
 
-Not using Unstated-Next because hook cant be used in class component.
+Not using the new Unstated-Next because hook cannot be used in the class component.
 
 ## Bootstrap
 
