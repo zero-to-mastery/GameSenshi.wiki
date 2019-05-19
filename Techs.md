@@ -52,7 +52,7 @@ The hype over redux is totally unreasonable, Unstated can be picked up in 5 minu
 
 Not using the new Unstated-Next because hook cannot be used in the class component.
 
-## Bootstrap
+## BLK (Bootstrap)
 
 BLK currently is the best in the market now(as for 2019), this is not something that we should change easily, however, please let the team know if you found better, we can use it in other projects.
 
@@ -70,7 +70,7 @@ We shall fully utilize CSS in JS techs, most likely [Styled Component](https://g
 
 since this is an e-commerce platform, we probably going to deals with quite a number of form, in this case, we shall use react final form, this is so much better than dealing with the form state our self.
 
-Why final form over Formik? This is because final form is more flexible, it handles validation individually and much smaller in size.
+Why Final Form over Formik? This is because Final Form is more flexible, it handles validation individually and much smaller in size.
 
 And yes, managing form is still difficult even with libraries.
 
