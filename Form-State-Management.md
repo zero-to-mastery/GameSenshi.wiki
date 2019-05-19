@@ -16,7 +16,7 @@ Below is my thinking process of how a perfect form should behave:
 
 5. If the user clicks the submit button without visiting or partially visiting the fields, we should change the state of `touched` to true and display "the field cannot be empty" message. We also don't need to validate `touched` fields because those already validate straight after user finish typing in such fields.
 
-6. When the user focuses on the field first time and did not type anything, we shouldn't start any new validation. 
+6. When the user focuses on the field for the first time and not typing anything, we shouldn't start any new validation (we also don't need to stop background validation in point 2). 
 
 7. When the user typing in the field, the field state is `active` and should highlight it with active color (normally blue). We do not validate until the user stop typing for a certain amount of time (eg 500ms) or leave the field.
 If the user leaves the field immediately after stop typing, put the field in `blur` state, de-highlight the field and immediately run the validation (do not wait for the 500ms)
