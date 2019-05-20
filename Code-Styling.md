@@ -21,4 +21,4 @@ The current rule of Prettier is
 
 The current rule of Eslint is same with the create react app. 
 
-Prettier rule has higher priority than Eslint.
+Prettier rule has higher priority than Eslint, this is done using https://prettier.io/docs/en/integrating-with-linters.html#recommended-configuration.
