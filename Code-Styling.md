@@ -1,4 +1,4 @@
-The formatting of the code is automatically done with [pretty quick](https://github.com/azz/pretty-quick) pre-commit hook, automatically.
+The formatting of the code is automatically done with Prettier [pretty quick](https://github.com/azz/pretty-quick) pre-commit hook.
 
 you can read hohttps://github.com/azz/pretty-quick
 
