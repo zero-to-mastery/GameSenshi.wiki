@@ -36,3 +36,14 @@ If the user leaves the field immediately after stop typing, put the field in `bl
 14. What action should we take if the user cleared the field (`dirty` is false)? There are two possibilities, first is we should de-highlighted `failed` or `success` since the value is now equal to the initial value and the field look like what it is initially; second is we do not de-highlight, the highlight remains as it is. I prefer the latter one because if we de-highlight, it may give the user a false impression that the field is not `required` and reduce user attention on this field.
 
 15. After the user clicks submit, scroll up to the first `failed` field (or first validating field, whichever first) and focus on it with extra highlight. 
+
+
+***
+
+Practically speaking, it is cumbersome to implement 100% of the features we want.
+
+Still, we manage to implement most of the features, largely thank React Final Form where a lot of functionality already made available to us.
+
+There is one feature that we are not able to implement now, that is to cancel the after-typing validation delay when blurred (the 500ms stuff). This is due to Final Form only validation when the user is modifying the input, not when the user blur or focus the field.
+
+This, however, doesn't concern much because the user probably takes more than 2 seconds to blur out the field.
