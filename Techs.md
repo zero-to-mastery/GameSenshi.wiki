@@ -40,10 +40,12 @@ Backend:
 
 We prioritize developing experience, so we choose techs that are easy to use and rich in resources if you have a better suggestion you are free to voice it out.
 
-## Rendering
+## React
 
 It is extremely unlikely we shift to Vue or Angular, we will utilize React till the end.
-You are free to use Class and Hook, but all cross component state must use Unstated-Next.
+
+We will not change existing class components of BLK (because it is too much work), but we encourage you to always use functional component if possible.
+
 May use isomorphic rendering like Nextjs in future but seem like the bar is too high for most people to contribute.
 
 ## Unstated
