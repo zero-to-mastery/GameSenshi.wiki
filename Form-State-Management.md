@@ -42,6 +42,13 @@ If the user leaves the field immediately after stop typing, put the field in `bl
 
 Practically speaking, it is cumbersome to implement 100% of the features we want.
 
-Still, we manage to implement most of the features, largely thank React Final Form where a lot of functionality already made available to us.
+Majority of the features is possible thanks to React Final Form but it is not without limitation and bug.
 
+Example of limitation:
 There is one feature which is especially problematic, that is to cancel the after-typing validation delay when blurred (the 500ms stuff). This is due to Final Form only validation when the user is modifying the input, not when the user blur or focus the field.
+
+Example of the bug:
+https://github.com/final-form/final-form-focus/issues/8
+This hinders the implementation of point 15.
+
+Currently, it is best that we implement not all but only up to 60% of the feature to reduce the complication and development time.
