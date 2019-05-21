@@ -45,7 +45,7 @@ Practically speaking, it is cumbersome to implement 100% of the features we want
 Majority of the features is possible thanks to React Final Form but it is not without limitation and bug.
 
 Example of limitation:
-There is one feature which is especially problematic, that is to cancel the after-typing validation delay when blurred (the 500ms stuff). This is due to Final Form only validation when the user is modifying the input, not when the user blur or focus the field.
+There is one feature which is especially problematic, that is to cancel the after-typing validation delay when blurred (the 500ms stuff). This is due to Final Form only validate when the user is modifying the input, not when the user blur or focus the field.
 
 Example of the bug:
 https://github.com/final-form/final-form-focus/issues/8
