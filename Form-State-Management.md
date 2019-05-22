@@ -25,6 +25,8 @@ If the user leaves the field immediately after stop typing, put the field in `bl
 
 9. During validation, load a spinner if the validation process is an async process. When the validation end, if it has no error, then highlight it as a `success` (normally green) else highlight it as a `failed` (normally red) and display error messages as text (possibly under the input field). If there is more than one condition why it failed, display all the conditions, this gives the user a clear clue what is wrong. Only display main errors, do not display chained error. 
 
+update: after repeatedly testing, I found that not showing error message while validating make the user feel much better, this is probably because errors message itself is a source of stress. If user needs clues, he can always wait until validation end and while he is waiting, we can entertain him with spinner.
+
 10. If the field was `active` and the user left the field, always highlight the field with `blur`(the default). Meanwhile, `success` and `failed` highlight should persist. 
 
 11. In this state, the field is `dirty`(the form has value and the value is not the same with initial value). Whether the validation result is a `succeed` or `failed`, as long as the user continues typing or revisit and start typing in the same field again, highlight the field as `active` but keep the error texts if any.
