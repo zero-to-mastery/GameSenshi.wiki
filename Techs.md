@@ -23,6 +23,7 @@ Backend:
 | [Web Push](https://github.com/web-push-libs/web-push) | Push Notification |   ⭐️⭐️⭐️   |   🌟🌟🌟   |
 | [CORS](https://github.com/expressjs/cors)             |       CORS        |    ⭐️⭐️    |     🌟     |
 | [Got](https://github.com/sindresorhus/got)            |     HTTP call     |    ⭐️⭐️    |    🌟🌟    |
+|[Yup](https://github.com/jquense/yup)|input validator|⭐️|🌟🌟|
 | [Busboy](https://github.com/mscdex/busboy)            |    Form Parser    |    ⭐️    |    🌟🌟    |
 | [UUID-v4](https://github.com/kelektiv/node-uuid)      |       UUID        |    ⭐️    |     🌟     |
 
