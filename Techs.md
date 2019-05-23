@@ -75,10 +75,10 @@ since this is an e-commerce platform, we probably going to deals with quite a nu
 
 Why Final Form over Formik? This is because Final Form is more flexible, it handles validation individually and much smaller in size.
 
-And yes, managing form is still difficult even with libraries.
+And yes, managing form is still [difficult](https://github.com/zero-to-mastery/GameSenshi/wiki/Form-State-Management) even with libraries.
 
 ## Yup
-Yup is a validator, use it with react final form.
+Yup is a validator, use it with react final form, a very neat library.
 
 ## Backend
 
