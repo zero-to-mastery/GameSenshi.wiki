@@ -39,6 +39,8 @@ update: after repeatedly testing, I found that not showing error message while v
 
 15. After the user clicks submit, scroll up to the first `failed` field (or first validating field, whichever first) and focus on it with extra highlight. 
 
+16. When we are running async validation (for example check if the user already exists) when the user just finishes typing but shortly after, before the validation end, the user enters new input again, we should cancel the previous request if the request hasn't resolved.
+
 
 ***
 
@@ -52,5 +54,8 @@ There is one feature which is especially problematic, that is to cancel the afte
 Example of the bug:
 https://github.com/final-form/final-form-focus/issues/8
 This hinders the implementation of point 15.
+
+Example of Complication:
+It is possible to carry out point 16, but with so much stuff going around, it may introduce bugs and debugging difficulty. 
 
 Currently, it is best that we implement not all but only up to 60% (this will be specified after the form is properly built) of the feature to reduce the complication and development time.
