@@ -54,6 +54,7 @@ There is one feature which is especially problematic, that is to cancel the afte
 Example of the bug:
 https://github.com/final-form/final-form-focus/issues/8
 This hinders the implementation of point 15.
+Update: After corrected the implementation of Final Form, this is now do-able, although it still has some issue with google autofill.
 
 Example of Complication:
 It is possible to carry out point 16, but with so much stuff going around, it may introduce bugs and debugging difficulty. 
