@@ -8,6 +8,7 @@ Frontend:
 | [Unstated](https://github.com/jamiebuilds/unstated)         | State Management  |  ⭐️⭐️⭐️⭐️  |   🌟🌟   |
 | [BLK(reactstrap)](https://github.com/creativetimofficial/blk-design-system-react) |     Bootstrap     |  ⭐️⭐️⭐️⭐️  |    🌟🌟    |
 |[React Final Form](https://github.com/final-form/react-final-form)|Form State Management|⭐️⭐️⭐️|🌟🌟🌟🌟🌟|
+|[React Router](https://reacttraining.com/react-router/web/guides/quick-start)|Routing|⭐️⭐️⭐️|🌟🌟🌟|
 | [CSS in JS](https://github.com/MicheleBertoli/css-in-js)                                           |     CSS     |   ⭐️⭐️⭐️   |   🌟🌟🌟   |
 | [WorkBox](https://developers.google.com/web/tools/workbox/)           |  Service Worker   |   ⭐️⭐️⭐️   |  🌟🌟🌟  |
 |[Yup](https://github.com/jquense/yup)|input validator|⭐️⭐️⭐️|🌟🌟|
@@ -55,6 +56,10 @@ The hype over redux is totally unreasonable, Unstated can be picked up in 5 minu
 
 Not using the new Unstated-Next because hook cannot be used in the class component.
 
+## React Router
+
+React without React Router is not React.
+
 ## BLK (Bootstrap)
 
 BLK currently is the best in the market now(as for 2019), this is not something that we should change easily, however, please let the team know if you found better, we can use it in other projects.
@@ -65,7 +70,7 @@ BLK use [reactstrap](https://reactstrap.github.io/) extensively.
 
 Seem like there is no alternative to WorkBox, so we gonna stick with this one.
 
-Yes this is a PWA project, no Swift, no Java, no Ionic, no Cordova, no Flutter, no React Native, only Web Tech.
+Yes, this is a PWA project, no Swift, no Java, no Ionic, no Cordova, no Flutter, no React Native, only Web Tech.
 
 ## CSS
 
@@ -80,12 +85,16 @@ Why Final Form over Formik? This is because Final Form is more flexible, it hand
 And yes, managing form is still [difficult](https://github.com/zero-to-mastery/GameSenshi/wiki/Form-State-Management) even with libraries.
 
 ## Yup
+
 Yup is a validator, use it with react final form, a very neat library.
 
 ## Firebase
+
 We decided to use firebase as it greatly reduces the workload, it is also a ground-up solution with nice SDK plus it comes with a free plan (which is very rare for backend service).
 
 ## Apollo Server
-we are going to implement GraphQL endpoint.
 
+we are going to implement GraphQL endpoint, no much library to choose from.
+
+=====================
 Other libraries are just standard libraries that we use, if you have better in mind, just let the team know.
