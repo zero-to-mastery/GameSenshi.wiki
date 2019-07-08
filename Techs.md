@@ -96,5 +96,5 @@ We decided to use firebase as it greatly reduces the workload, it is also a grou
 
 we are going to implement GraphQL endpoint, no much library to choose from.
 
-=====================
+=====================  
 Other libraries are just standard libraries that we use, if you have better in mind, just let the team know.
