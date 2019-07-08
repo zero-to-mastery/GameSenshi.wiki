@@ -90,11 +90,11 @@ Yup is a validator, use it with react final form, a very neat library.
 
 ## Firebase
 
-We decided to use firebase as it greatly reduces the workload, it is also a ground-up solution with nice SDK plus it comes with a free plan (which is very rare for backend service).
+We decided to use Firebase as it greatly reduces the workload(this is very important for a small team, even big team can benefit from it), it is also a ground-up solution with nice SDK plus it comes with a free plan (which is very rare for backend service).
 
 ## Apollo Server
 
-we are going to implement GraphQL endpoint, no much library to choose from.
+we are going to implement GraphQL endpoint, not much library to choose from.
 
 =====================  
 Other libraries are just standard libraries that we use, if you have better in mind, just let the team know.
