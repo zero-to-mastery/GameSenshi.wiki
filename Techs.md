@@ -19,6 +19,7 @@ Backend:
 | Tech                                                  |       Usage       |  Priority  | Difficulty |
 | :---------------------------------------------------- | :---------------: | :--------: | :--------: |
 | [Firebase](https://firebase.google.com/)              |      Backend      | ⭐️⭐️⭐️⭐️⭐️ |  🌟🌟🌟🌟  |
+|[Apollo Server](https://www.apollographql.com/docs/apollo-server/)|API|⭐️⭐️⭐️|🌟🌟🌟🌟🌟|
 | [Web Push](https://github.com/web-push-libs/web-push) | Push Notification |   ⭐️⭐️⭐️   |   🌟🌟🌟   |
 | [CORS](https://github.com/expressjs/cors)             |       CORS        |    ⭐️⭐️    |     🌟     |
 | [Request Promise](https://github.com/request/request-promise#readme)            |     HTTP call     |    ⭐️⭐️    |    🌟🌟    |
@@ -81,8 +82,10 @@ And yes, managing form is still [difficult](https://github.com/zero-to-mastery/G
 ## Yup
 Yup is a validator, use it with react final form, a very neat library.
 
-## Backend
-
+## Firebase
 We decided to use firebase as it greatly reduces the workload, it is also a ground-up solution with nice SDK plus it comes with a free plan (which is very rare for backend service).
+
+## Apollo Server
+we are going to implement GraphQL endpoint.
 
 Other libraries are just standard libraries that we use, if you have better in mind, just let the team know.
