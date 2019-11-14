@@ -4,17 +4,6 @@ Note that if new formatting rule is added, this will not automatically format th
 
 To format all the code, you can `npm run lint`, this will fix all the format problem according to Prettier and Eslint if possible.
 
-The current rule of Prettier is
-```
-"eslintIntegration": true,
-"singleQuote": true,
-"jsxSingleQuote": true,
-"trailingComma": "es5",
-"semi": false,
-"jsxBracketSameLine": true,
-"useTabs": true
-```
+the rules of Eslint and Prettier can be found in `package.json`
 
-The current rule of Eslint is same with the create react app. 
-
-Prettier rule has higher priority than Eslint, this is done using [Prettier linter integration](https://prettier.io/docs/en/integrating-with-linters.html#recommended-configuration.).
+Prettier rule priority is higher than Eslint, this is done using [Prettier linter integration](https://prettier.io/docs/en/integrating-with-linters.html#recommended-configuration.).
