@@ -45,9 +45,9 @@ We prioritize developing experience, so we choose techs that are easy to use and
 
 It is extremely unlikely we shift to Vue or Angular, we will utilize React till the end.
 
-We will not change existing class components of BLK (because it is too much work), but we encourage you to always use functional component if possible.
+We will slowly convert class components of BLK into functional components, all new components should be written as a functional component, no class components in this project.
 
-May use isomorphic rendering like Nextjs in the future for better SEO but it seems like the bar is too high for most people to contribute, the same reason why this project is not Typescript project.
+May use isomorphic rendering like Nextjs in the future for better SEO but it seems like the bar is too high for most people to contribute, the same reason why this project is not a Typescript project.
 
 ## Unstated
 
@@ -73,9 +73,11 @@ Yes, this is a PWA project, no Swift, no Java, no Ionic, no Cordova, no Flutter,
 
 ## CSS
 
-We will use CSS Module in this project, for anything need complicated than We would go straight to CSS in JS, most likely [Styled Component](https://github.com/styled-components/styled-components), [JSS](https://github.com/cssinjs/jss) or [Emotion](https://github.com/emotion-js/emotion).
+We will use CSS Module in this project, and Create React App already configured the Webpack for us. 
 
-It is either CSS Module or CSS In JS, no SASS or SCSS as we would like to deal with CSS and JS syntax only, fewer languages = fewer complications. 
+For anything complicated than that we would go straight to CSS in JS(which is much more powerful than SASS), most likely [Styled Component](https://github.com/styled-components/styled-components), [JSS](https://github.com/cssinjs/jss) or [Emotion](https://github.com/emotion-js/emotion).
+
+It is either CSS Module or CSS In JS, no SASS or SCSS as we would like to deal with CSS, JS and JSX syntax only, fewer languages = fewer complications = fewer technicals barriers. 
 
 As for components library, you are free to use any resources you want, as long as it doesn't bloat the app, look nice and most importantly, provide sleek users experience.
 
