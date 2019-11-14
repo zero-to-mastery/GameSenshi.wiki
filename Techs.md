@@ -9,7 +9,7 @@ Frontend:
 | [BLK(reactstrap)](https://github.com/creativetimofficial/blk-design-system-react) |     Bootstrap     |  ⭐️⭐️⭐️⭐️  |    🌟🌟    |
 |[React Final Form](https://github.com/final-form/react-final-form)|Form State Management|⭐️⭐️⭐️|🌟🌟🌟🌟🌟|
 |[React Router](https://reacttraining.com/react-router/web/guides/quick-start)|Routing|⭐️⭐️⭐️|🌟🌟🌟|
-| [CSS in JS](https://github.com/MicheleBertoli/css-in-js)                                           |     CSS     |   ⭐️⭐️⭐️   |   🌟🌟🌟   |
+| [CSS Module](https://github.com/css-modules/css-modules)                                           |     CSS     |   ⭐️   |   🌟   |
 | [WorkBox](https://developers.google.com/web/tools/workbox/)           |  Service Worker   |   ⭐️⭐️⭐️   |  🌟🌟🌟  |
 |[Yup](https://github.com/jquense/yup)|input validator|⭐️⭐️⭐️|🌟🌟|
 | [LocalForage](https://github.com/localForage/localForage)             | IndexedDB Wrapper |    ⭐️    |     🌟     |
@@ -19,11 +19,10 @@ Backend:
 
 | Tech                                                  |       Usage       |  Priority  | Difficulty |
 | :---------------------------------------------------- | :---------------: | :--------: | :--------: |
-| [Firebase](https://firebase.google.com/)              |      Backend      | ⭐️⭐️⭐️⭐️⭐️ |  🌟🌟🌟🌟  |
+| [Firebase](https://firebase.google.com/)              |      Backend      | ⭐️⭐️⭐️⭐️⭐️ |  🌟🌟🌟  |
 |[Apollo Server](https://www.apollographql.com/docs/apollo-server/)|API|⭐️⭐️⭐️|🌟🌟🌟🌟🌟|
 | [Web Push](https://github.com/web-push-libs/web-push) | Push Notification |   ⭐️⭐️⭐️   |   🌟🌟🌟   |
 | [CORS](https://github.com/expressjs/cors)             |       CORS        |    ⭐️⭐️    |     🌟     |
-| [Request Promise](https://github.com/request/request-promise#readme)            |     HTTP call     |    ⭐️⭐️    |    🌟🌟    |
 |[Yup](https://github.com/jquense/yup)|input validator|⭐️|🌟🌟|
 | [Busboy](https://github.com/mscdex/busboy)            |    Form Parser    |    ⭐️    |    🌟🌟    |
 | [UUID-v4](https://github.com/kelektiv/node-uuid)      |       UUID        |    ⭐️    |     🌟     |
@@ -48,13 +47,13 @@ It is extremely unlikely we shift to Vue or Angular, we will utilize React till 
 
 We will not change existing class components of BLK (because it is too much work), but we encourage you to always use functional component if possible.
 
-May use isomorphic rendering like Nextjs in future but seem like the bar is too high for most people to contribute.
+May use isomorphic rendering like Nextjs in the future for better SEO but it seems like the bar is too high for most people to contribute, the same reason why this project is not Typescript project.
 
 ## Unstated
 
 The hype over redux is totally unreasonable, Unstated can be picked up in 5 minutes and basically can do most things you need in redux.
 
-Not using the new Unstated-Next because hook cannot be used in the class component.
+Not using the new Unstated-Next because Hook cannot be used in the class component.
 
 ## React Router
 
@@ -74,11 +73,15 @@ Yes, this is a PWA project, no Swift, no Java, no Ionic, no Cordova, no Flutter,
 
 ## CSS
 
-We shall fully utilize CSS in JS techs, most likely [Styled Component](https://github.com/styled-components/styled-components), [JSS](https://github.com/cssinjs/jss) or [Emotion](https://github.com/emotion-js/emotion). We encourage you to write all your CSS in JS. As for components library, you are free to use any resources you want, as long as it doesn't bloat the app and look nice.
+We will use CSS Module in this project, for anything need complicated than We would go straight to CSS in JS, most likely [Styled Component](https://github.com/styled-components/styled-components), [JSS](https://github.com/cssinjs/jss) or [Emotion](https://github.com/emotion-js/emotion).
+
+It is either CSS Module or CSS In JS, no SASS or SCSS as we would like to deal with CSS and JS syntax only, fewer languages = fewer complications. 
+
+As for components library, you are free to use any resources you want, as long as it doesn't bloat the app and look nice.
 
 ## React Final Form
 
-since this is an e-commerce platform, we probably going to deals with quite a number of form, in this case, we shall use react final form, this is so much better than dealing with the form state our self.
+since this is an e-commerce platform, we probably going to deals with quite a number of forms, in this case, we shall use react final form, this is so much better than dealing with the form state our self.
 
 Why Final Form over Formik? This is because Final Form is more flexible, it handles validation individually and much smaller in size.
 
@@ -90,7 +93,11 @@ Yup is a validator, use it with react final form, a very neat library.
 
 ## Firebase
 
-We decided to use Firebase as it greatly reduces the workload(this is very important for a small team, even big team can benefit from it), it is also a ground-up solution with nice SDK plus it comes with a free plan (which is very rare for backend service).
+Firebase is a solid choice to greatly reduces backend workload so we can focus on front end creativity task and user experience, plus 99.99% of time firebase definitely does better job in setup the server than you and do it with much cheaper cost.
+
+I would even go further to say that in this decade, there is virtually no reason to set up your own server.
+
+Why Firebase? Why not AWS? For a very simple reason, Firebase SDK is much easier to use(ease of use and development are heavily emphasized in this project) plus it comes with a no expiration free plan (which is very rare for backend service).
 
 ## Apollo Server
 
