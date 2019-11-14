@@ -93,7 +93,7 @@ Yup is a validator, use it with react final form, a very neat library.
 
 ## Firebase
 
-Firebase is a solid choice to greatly reduces backend workload so we can focus on front end creativity task and user experience, plus 99.99% of time firebase definitely does better job in setup the server than you and do it with much cheaper cost.
+Firebase is a solid choice to greatly reduces backend workload so we can focus on front end creativity task and user experience, plus 99.99% of time firebase definitely does a better job in setup the server than you and do it with a much lower cost.
 
 I would even go further to say that in this decade, there is virtually no reason to set up your own server.
 
