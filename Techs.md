@@ -77,7 +77,7 @@ We will use CSS Module in this project, for anything need complicated than We wo
 
 It is either CSS Module or CSS In JS, no SASS or SCSS as we would like to deal with CSS and JS syntax only, fewer languages = fewer complications. 
 
-As for components library, you are free to use any resources you want, as long as it doesn't bloat the app and look nice.
+As for components library, you are free to use any resources you want, as long as it doesn't bloat the app, look nice and most importantly, provide sleek users experience.
 
 ## React Final Form
 
