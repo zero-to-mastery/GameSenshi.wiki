@@ -73,7 +73,7 @@ Yes, this is a PWA project, no Swift, no Java, no Ionic, no Cordova, no Flutter,
 
 ## CSS
 
-We will use CSS Module in this project, and Create React App already configured the Webpack for us. 
+We use CSS Module in this project, and Create React App already configured the Webpack for us. 
 
 For anything complicated than that we would go straight to CSS in JS(which is much more powerful than SASS), most likely [Styled Component](https://github.com/styled-components/styled-components), [JSS](https://github.com/cssinjs/jss) or [Emotion](https://github.com/emotion-js/emotion).
 
@@ -100,6 +100,15 @@ Firebase is a solid choice to greatly reduces backend workload so we can focus o
 I would even go further to say that in this decade, there is virtually no reason to set up your own server.
 
 Why Firebase? Why not AWS? For a very simple reason, Firebase SDK is much easier to use(ease of use and development are heavily emphasized in this project) plus it comes with a no expiration free plan (which is very rare for backend service).
+
+This is what we use Firebase for:
+1. Authentication
+2. Endpoint
+3. Storage
+4. Database
+5. Chat
+
+All can be done with just few lines of code with Firebase SDK, it is crazy not to utilize it.
 
 ## Apollo Server
 
