@@ -109,8 +109,11 @@ This is what we use Firebase for:
 3. Storage
 4. Database
 5. Chat
+6. 
 
-All can be done with just few lines of code with Firebase SDK, it is crazy not to utilize it.
+All can be done with just a few lines of code with Firebase SDK, plus plus plus Admin page is ready, so you don't need to build one yourself!
+
+It is crazy not to utilize it.
 
 ## Apollo Server
 
