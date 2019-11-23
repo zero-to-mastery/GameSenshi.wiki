@@ -79,6 +79,8 @@ For anything complicated than that we would go straight to CSS in JS(which is mu
 
 It is either CSS Module or CSS In JS, no SASS or SCSS as we would like to deal with CSS, JS and JSX syntax only, fewer languages = fewer complications = fewer technicals barriers. 
 
+However, do note that we still need SCSS to deal with vendor's stylesheets.
+
 As for components library, you are free to use any resources you want, as long as it doesn't bloat the app, look nice and most importantly, provide sleek users experience.
 
 ## React Final Form
