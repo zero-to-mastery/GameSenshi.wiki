@@ -73,11 +73,11 @@ Yes, this is a PWA project, no Swift, no Java, no Ionic, no Cordova, no Flutter,
 
 ## CSS
 
-We use CSS Module in this project, and Create React App already configured the Webpack for us. 
+No SASS or SCSS, we go straight to CSS in JS which is much more powerful than SASS/SCSS, the tech we decided is [Styled Component](https://www.styled-components.com/) as it is very easy to pick up and widely popular.
 
-For anything complicated than that we would go straight to CSS in JS(which is much more powerful than SASS), most likely [Styled Component](https://github.com/styled-components/styled-components), [JSS](https://github.com/cssinjs/jss) or [Emotion](https://github.com/emotion-js/emotion).
+It is either CSS(CSS module) or CSS In JS, no SASS or SCSS. The benefit of not using SASS/SCSS is we only deal with CSS syntax, what you write in Styled Component is basically CSS syntax and some Javascript.
 
-It is either CSS Module or CSS In JS, no SASS or SCSS as we would like to deal with CSS, JS and JSX syntax only, fewer languages = fewer complications = fewer technicals barriers. 
+fewer languages = fewer complications = fewer technicals barriers. 
 
 However, do note that we still need SCSS to deal with vendor's stylesheets.
 
