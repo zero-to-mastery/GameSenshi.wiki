@@ -26,4 +26,4 @@ The last location (last route before current route) is also going to affect your
 | logged in | replace to Last Location***| no action| no action|
 | logged out | no action| push to sign in route or show him sign in pop up | no action|
 
-* *** in case Last Location existand is Private, then the logged in user should visit the Private Last Location if the current route is Public. This usually happens when logged out user try to visit Private route and push to Public sign in route(which described in above), after he logged in, then redirect him back to the Private route. However such case wont exist if you show sign in pop up instead.
+* *** in case Last Location exist and is Private, then the logged in user should visit the Private Last Location if the current route is Public. This usually happens when logged out user try to visit Private route and push to Public sign in route(which described in above), after he logged in, then redirect him back to the Private route. However such case wont exist if you show sign in pop up instead.
