@@ -17,7 +17,7 @@ The last location (last route before current route) is also going to affect your
 | logged out | no action| push to sign in route or show him sign in pop up** | no action|
 
 
-* If we are currently login and try to navigate Public route, we should replace the Public route last Free location route (if not exist then Index route). Why replace but not push? Because there is no point for a logged in user has the possibility go back to Public route (which is a sign in route), he has no such need. And if he logged out and try to navigate Private route, still he has no need to go back to the sign in route, because he will automatically enter the next routing procedure, which means replacing the Public Route totally make sense.
+* If we are currently login and try to navigate Public route, we should replace the current route with Last Free Location route (if not exist then Index route). Why replace but not push? Because there is no point for a logged in user has the possibility go back to Public route (which is a sign in route), he has no such need. And if he logged out and try to navigate Private route, still he has no need to go back to the sign in route, because he will automatically enter the next routing procedure, which means replacing the Public Route totally make sense.
 ** If a logged out user try to visit a Private, then push him to Sign In route or show him sign in pop up.
 
 ## If Last Location is Private
