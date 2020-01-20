@@ -3,7 +3,7 @@ Here is a list of techs we use to build the project.
 Frontend:
 
 | Tech                                                                  |       Usage       |  Priority  | Difficulty |
-| :-------------------------------------------------------------------- | :---------------: | :--------: | :--------: |
+| :-------------------------------------------------------------------- : | :---------------: | :--------: | :--------: |
 | [React](https://reactjs.org/)                                         |     Rendering     | ⭐️⭐️⭐️⭐️⭐️ | 🌟🌟🌟🌟🌟 |
 | [Unstated](https://github.com/jamiebuilds/unstated)         | State Management  |  ⭐️⭐️⭐️⭐️  |   🌟🌟   |
 | [BLK(reactstrap)](https://github.com/creativetimofficial/blk-design-system-react) |     Bootstrap     |  ⭐️⭐️⭐️⭐️  |    🌟🌟    |
@@ -18,7 +18,7 @@ Frontend:
 Backend:
 
 | Tech                                                  |       Usage       |  Priority  | Difficulty |
-| :---------------------------------------------------- | :---------------: | :--------: | :--------: |
+| :----------------------------------------------------: | :---------------: | :--------: | :--------: |
 | [Firebase](https://firebase.google.com/)              |      Backend      | ⭐️⭐️⭐️⭐️⭐️ |  🌟🌟🌟  |
 |[Apollo Server](https://www.apollographql.com/docs/apollo-server/)|API|⭐️⭐️⭐️|🌟🌟🌟🌟🌟|
 | [Web Push](https://github.com/web-push-libs/web-push) | Push Notification |   ⭐️⭐️⭐️   |   🌟🌟🌟   |
