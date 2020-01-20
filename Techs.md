@@ -3,7 +3,7 @@ Here is a list of techs we use to build the project.
 Frontend:
 
 | Tech                                                                  |       Usage       |  Priority  | Difficulty |
-| :-------------------------------------------------------------------- : | :---------------: | :--------: | :--------: |
+| :----------------------------------------------------: | :---------------: | :--------: | :--------: |
 | [React](https://reactjs.org/)                                         |     Rendering     | ⭐️⭐️⭐️⭐️⭐️ | 🌟🌟🌟🌟🌟 |
 | [Unstated](https://github.com/jamiebuilds/unstated)         | State Management  |  ⭐️⭐️⭐️⭐️  |   🌟🌟   |
 | [BLK(reactstrap)](https://github.com/creativetimofficial/blk-design-system-react) |     Bootstrap     |  ⭐️⭐️⭐️⭐️  |    🌟🌟    |
