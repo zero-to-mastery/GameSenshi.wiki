@@ -27,3 +27,11 @@ The last location (last route before current route) is also going to affect your
 | logged out | no action| push to sign in route or show him sign in pop up | no action|
 
 * *** in case Last Location exist and is Private, then the logged in user should visit the Private Last Location if the current route is Public. This usually happens when logged out user try to visit Private route and push to Public sign in route(which described in above), after he logged in, then redirect him back to the Private route. However such case wont exist if you show sign in pop up instead.
+
+TLDR:
+1. If logged in and if current route is Public, best **replace **the current route with Last FREE/PRIVATE Location, if Last Location is not exist, **replace **to Index route 
+2. If logged out and if current route is Private, show sign in pop up or push to sign in route which is Public.
+
+TLDR's TLDR
+1. logged in -> replace
+2. logged out -> push
